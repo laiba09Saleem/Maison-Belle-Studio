@@ -1,0 +1,6 @@
+{
+  "name": "Maison Belle Studio",
+  "description": "Where Beauty Meets Elegance. A luxury beauty salon and hair studio showcase featuring signature services, editorial gallery, and appointment booking with WhatsApp integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
