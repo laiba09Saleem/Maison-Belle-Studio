@@ -29,14 +29,6 @@ The project presents a complete salon website experience with:
 
 ---
 
-## Live Demo
-
-[https://maison-belle-studio.vercel.app/](https://maison-belle-studio.vercel.app/)
-
-The live deployment is hosted on Vercel.
-
----
-
 ## Technology Stack
 
 - **React 19**
@@ -245,29 +237,10 @@ The same file also contains:
 
 Update these values before launch to replace demo content.
 
-### WhatsApp Number Format
-
-Set `whatsappNumber` to international digits only:
-
-```ts
-whatsappNumber: '15550192834',
-```
-
-Do not include `+`, spaces, brackets, or dashes in `whatsappNumber`.
-
-Use `whatsappDisplay` for a human-readable phone format:
-
-```ts
-whatsappDisplay: '+1 (555) 019-2834',
-```
-
----
-
 ## Demo Content Notice
 
 The current repository intentionally contains placeholder/demo content, including:
 
-- Demo WhatsApp number
 - Demo phone number
 - Example email address
 - Replaceable demo address
@@ -354,4 +327,3 @@ No license file is currently included. Add an appropriate license before distrib
 
 ---
 
-**Live Website:** [https://maison-belle-studio.vercel.app/](https://maison-belle-studio.vercel.app/)
